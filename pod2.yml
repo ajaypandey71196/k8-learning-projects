@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  creationTimestamp: null
+  labels:
+    run: 3ndstpod
+  name: 3ndstpod
+spec:
+  containers:
+  - image: coolgourav147/nginx-custom
+    name: 3ndstpod
+    resources: {}
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+status: {}
