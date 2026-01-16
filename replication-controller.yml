@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: ReplicationController
+metadata:
+  name: cloud-data
+spec:
+  replicas: 3
+  selector:
+    team: dev-new
+  template:
+    metadata:
+      name: cloud-data
+      labels:
+        team: dev-new
+    spec:
+      containers:
+       - name: cloud-lab
+         image: nginx:1.9
+         ports:
+           - containerPort: 80 
+

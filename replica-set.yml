@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: cloud-data
+spec:
+  replicas: 3
+  selector:
+    matchExpressions:
+     - key: team
+       operator: In
+       values:
+         - dev
+         - prod
+         - stage
+  template:
+    metadata:
+      name: cloud-data
+      labels:
+        team: dev
+    spec:
+      containers:
+       - name: cloud-lab
+         image: nginx:1.9
+         ports:
+           - containerPort: 80 
+
