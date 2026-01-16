@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: portfolio-html
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Ajay | DevOps Engineer</title>
+      <style>
+        body { font-family: Arial; background:#0f172a; color:white; text-align:center; }
+        h1 { color:#38bdf8; }
+      </style>
+    </head>
+    <body>
+      <h1>Hi, I'm Ajay 👋</h1>
+      <p>DevOps Engineer | Kubernetes | Docker | AWS</p>
+      <p>Learning Kubernetes on kind 🚀</p>
+    </body>
+    </html>
+
