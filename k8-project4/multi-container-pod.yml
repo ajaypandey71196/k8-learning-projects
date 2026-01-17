@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cloud1  
+spec:
+  containers:
+   - name: 1st-container
+     image: nginx
+     args: ["sleep", "3600"]
+
+   - name: 2nd-container
+     image: nginx
